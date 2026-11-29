@@ -305,6 +305,57 @@
       "link": "https://tiktok.com/@beastgodclipgod/video/7713328853103430951",
       "obavijest": true,
       "pregledi_obavijesti": []
+    },
+    {
+      "id": "IronicZanyCaterpillarPermaSmug-3ZYFJKA2q243HCGw",
+      "streamer": "jynxzi",
+      "naslov": "bro was getting more unsure by the minute",
+      "hook": "bro was getting more unsure by",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/IronicZanyCaterpillarPermaSmug-3ZYFJKA2q243HCGw",
+      "pregleda_twitch": 2021,
+      "termin": "2026-11-29 12:45",
+      "zakazano": "2026-11-29T13:44:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1795955391/twitch-clips/jynxzi-IronicZanyCaterpillarPermaSmug-3ZYFJKA2q243HCGw.mp4",
+      "buffer": {
+        "6b0c1ac16bb6589bea7539e0": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "ImportantFuriousGuanacoPhilosoraptor--NwLWyhtTWxMEVuJ",
+      "streamer": "jynxzi",
+      "naslov": "GET OUT",
+      "hook": "GET OUT",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/ImportantFuriousGuanacoPhilosoraptor--NwLWyhtTWxMEVuJ",
+      "pregleda_twitch": 1418,
+      "termin": "2026-11-29 20:24",
+      "zakazano": "2026-11-29T20:24:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1795955444/twitch-clips/jynxzi-ImportantFuriousGuanacoPhilosoraptor--NwLWyhtTWxMEVuJ.mp4",
+      "buffer": {
+        "6b0c1af6b0c89c1e602acd27": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "SavageDarkAirGuitarCurseLit-A6gIkSDVry-kNfwf",
+      "streamer": "jynxzi",
+      "naslov": "jynxzi gta",
+      "hook": "jynxzi gta",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/SavageDarkAirGuitarCurseLit-A6gIkSDVry-kNfwf",
+      "pregleda_twitch": 1190,
+      "termin": "2026-11-29 22:54",
+      "zakazano": "2026-11-29T22:54:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1795955472/twitch-clips/jynxzi-SavageDarkAirGuitarCurseLit-A6gIkSDVry-kNfwf.mp4",
+      "buffer": {
+        "6b0c1b11ddde5ee10f264197": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
     }
   ],
   "upozorenje": "2026-11-24"
