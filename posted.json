@@ -458,6 +458,57 @@
       "link": null,
       "obavijest": true,
       "pregledi_obavijesti": []
+    },
+    {
+      "id": "CorrectPreciousApeANELE-o27za61xbr5YYhSn",
+      "streamer": "jynxzi",
+      "naslov": "Jynxzi-s first one in a krillion",
+      "hook": "Jynxzi-s first one in a krillion",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/CorrectPreciousApeANELE-o27za61xbr5YYhSn",
+      "pregleda_twitch": 1630,
+      "termin": "2026-12-02 12:29",
+      "zakazano": "2026-12-02T12:29:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1796183566/twitch-clips/jynxzi-CorrectPreciousApeANELE-o27za61xbr5YYhSn.mp4",
+      "buffer": {
+        "6b0f9610667b9591ec09a7e4": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "RelatedCrepuscularKoupreyUWot-JznudD8v70RL6ETH",
+      "streamer": "jynxzi",
+      "naslov": "evil nick",
+      "hook": "evil nick",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/RelatedCrepuscularKoupreyUWot-JznudD8v70RL6ETH",
+      "pregleda_twitch": 1364,
+      "termin": "2026-12-02 14:53",
+      "zakazano": "2026-12-02T14:53:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1796183596/twitch-clips/jynxzi-RelatedCrepuscularKoupreyUWot-JznudD8v70RL6ETH.mp4",
+      "buffer": {
+        "6b0f962e667b9591ec09b708": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "BombasticSmoggyCarrotEagleEye-qtyYAtcpHrYGYkPF",
+      "streamer": "caseoh_",
+      "naslov": "bathroom scare",
+      "hook": "bathroom scare",
+      "twitch": "https://www.twitch.tv/caseoh_/clip/BombasticSmoggyCarrotEagleEye-qtyYAtcpHrYGYkPF",
+      "pregleda_twitch": 6414,
+      "termin": "2026-12-02 19:40",
+      "zakazano": "2026-12-02T19:40:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1796183631/twitch-clips/caseoh_-BombasticSmoggyCarrotEagleEye-qtyYAtcpHrYGYkPF.mp4",
+      "buffer": {
+        "6b0f9651a547c92df83b792c": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
     }
   ],
   "upozorenje": "2026-11-24"
