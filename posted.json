@@ -473,7 +473,7 @@
         "6b0f9610667b9591ec09a7e4": "tiktok"
       },
       "link": null,
-      "obavijest": false,
+      "obavijest": true,
       "pregledi_obavijesti": []
     },
     {
@@ -490,7 +490,7 @@
         "6b0f962e667b9591ec09b708": "tiktok"
       },
       "link": null,
-      "obavijest": false,
+      "obavijest": true,
       "pregledi_obavijesti": []
     },
     {
@@ -507,7 +507,7 @@
         "6b0f9651a547c92df83b792c": "tiktok"
       },
       "link": null,
-      "obavijest": false,
+      "obavijest": true,
       "pregledi_obavijesti": []
     }
   ],
