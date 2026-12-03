@@ -509,6 +509,57 @@
       "link": null,
       "obavijest": true,
       "pregledi_obavijesti": []
+    },
+    {
+      "id": "SullenProductiveNikudonDogFace-WHn5zQpYZUaphvn8",
+      "streamer": "jynxzi",
+      "naslov": "jynzi react",
+      "hook": "jynzi react",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/SullenProductiveNikudonDogFace-WHn5zQpYZUaphvn8",
+      "pregleda_twitch": 1144,
+      "termin": "2026-12-03 13:03",
+      "zakazano": "2026-12-03T13:03:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1796266939/twitch-clips/jynxzi-SullenProductiveNikudonDogFace-WHn5zQpYZUaphvn8.mp4",
+      "buffer": {
+        "6b10dbbe29c7a3183cc3b21d": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "CrypticLovelyLocustStrawBeary-fa5iJVNKy57nvH4j",
+      "streamer": "jynxzi",
+      "naslov": "Happy Thanksgiving!",
+      "hook": "Happy Thanksgiving!",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/CrypticLovelyLocustStrawBeary-fa5iJVNKy57nvH4j",
+      "pregleda_twitch": 1085,
+      "termin": "2026-12-03 17:35",
+      "zakazano": "2026-12-03T17:35:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1796266963/twitch-clips/jynxzi-CrypticLovelyLocustStrawBeary-fa5iJVNKy57nvH4j.mp4",
+      "buffer": {
+        "6b10dbd5d3dcc50e950c2766": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "BoldPluckyEggplantPeanutButterJellyTime-LRxcUQMpAVZ8a638",
+      "streamer": "caseoh_",
+      "naslov": "messed up",
+      "hook": "messed up",
+      "twitch": "https://www.twitch.tv/caseoh_/clip/BoldPluckyEggplantPeanutButterJellyTime-LRxcUQMpAVZ8a638",
+      "pregleda_twitch": 6638,
+      "termin": "2026-12-03 22:43",
+      "zakazano": "2026-12-03T22:43:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1796267000/twitch-clips/caseoh_-BoldPluckyEggplantPeanutButterJellyTime-LRxcUQMpAVZ8a638.mp4",
+      "buffer": {
+        "6b10dbfaf2ff418fa8a3e787": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
     }
   ],
   "upozorenje": "2026-11-24"
