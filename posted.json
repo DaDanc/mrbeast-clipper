@@ -541,7 +541,7 @@
         "6b10dbd5d3dcc50e950c2766": "tiktok"
       },
       "link": null,
-      "obavijest": false,
+      "obavijest": true,
       "pregledi_obavijesti": []
     },
     {
@@ -558,7 +558,7 @@
         "6b10dbfaf2ff418fa8a3e787": "tiktok"
       },
       "link": null,
-      "obavijest": false,
+      "obavijest": true,
       "pregledi_obavijesti": []
     }
   ],
