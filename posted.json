@@ -560,6 +560,57 @@
       "link": null,
       "obavijest": true,
       "pregledi_obavijesti": []
+    },
+    {
+      "id": "BumblingGorgeousKangarooCharlietheUnicorn-8qmAsVcOyoSEQ8Y0",
+      "streamer": "jynxzi",
+      "naslov": "intelligence",
+      "hook": "intelligence",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/BumblingGorgeousKangarooCharlietheUnicorn-8qmAsVcOyoSEQ8Y0",
+      "pregleda_twitch": 2157,
+      "termin": "2026-12-04 12:23",
+      "zakazano": "2026-12-04T12:23:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1796361849/twitch-clips/jynxzi-BumblingGorgeousKangarooCharlietheUnicorn-8qmAsVcOyoSEQ8Y0.mp4",
+      "buffer": {
+        "6b124e7ba18c5738a0190303": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "SparklingObliqueSquidFailFish-FjiB1vOC_LNBP_Fn",
+      "streamer": "jynxzi",
+      "naslov": "Jynxzi reacts to BIGBAYGUCCI",
+      "hook": "Jynxzi reacts to BIGBAYGUCCI",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/SparklingObliqueSquidFailFish-FjiB1vOC_LNBP_Fn",
+      "pregleda_twitch": 2001,
+      "termin": "2026-12-04 15:03",
+      "zakazano": "2026-12-04T15:03:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1796361909/twitch-clips/jynxzi-SparklingObliqueSquidFailFish-FjiB1vOC_LNBP_Fn.mp4",
+      "buffer": {
+        "6b124eb750a418a6463652a3": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "PrettiestUninterestedMarrowThisIsSparta-adQGo0K8Noqt6GD1",
+      "streamer": "jynxzi",
+      "naslov": "hivise troll",
+      "hook": "hivise troll",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/PrettiestUninterestedMarrowThisIsSparta-adQGo0K8Noqt6GD1",
+      "pregleda_twitch": 1422,
+      "termin": "2026-12-04 20:46",
+      "zakazano": "2026-12-04T20:46:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1796361941/twitch-clips/jynxzi-PrettiestUninterestedMarrowThisIsSparta-adQGo0K8Noqt6GD1.mp4",
+      "buffer": {
+        "6b124ed62fdb99400be2e24e": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
     }
   ],
   "upozorenje": "2026-11-24"
