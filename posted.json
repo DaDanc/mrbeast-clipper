@@ -611,6 +611,57 @@
       "link": "https://tiktok.com/@beastgodclipgod/video/7715537566014934311",
       "obavijest": true,
       "pregledi_obavijesti": []
+    },
+    {
+      "id": "JoyousTubularWolverineLitty-p-i72u4nXuwfzkK8",
+      "streamer": "jynxzi",
+      "naslov": "Jynxzi reacts to THAT mandy scene",
+      "hook": "Jynxzi reacts to THAT mandy scene",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/JoyousTubularWolverineLitty-p-i72u4nXuwfzkK8",
+      "pregleda_twitch": 3177,
+      "termin": "2026-12-05 16:25",
+      "zakazano": "2026-12-05T16:25:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1796474017/twitch-clips/jynxzi-JoyousTubularWolverineLitty-p-i72u4nXuwfzkK8.mp4",
+      "buffer": {
+        "6b1404a224addd1d94a036f6": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "PuzzledVainTrayNotATK-I6FJChAHJWvitbbR",
+      "streamer": "jynxzi",
+      "naslov": "crash out",
+      "hook": "crash out",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/PuzzledVainTrayNotATK-I6FJChAHJWvitbbR",
+      "pregleda_twitch": 1724,
+      "termin": "2026-12-05 19:46",
+      "zakazano": "2026-12-05T19:46:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1796474068/twitch-clips/jynxzi-PuzzledVainTrayNotATK-I6FJChAHJWvitbbR.mp4",
+      "buffer": {
+        "6b1404d71761efaf002f5380": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "NurturingDeliciousPandaSquadGoals-TE6SELfItoL1LVFH",
+      "streamer": "jynxzi",
+      "naslov": "Jynxzi reacting to mooda",
+      "hook": "Jynxzi reacting to mooda",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/NurturingDeliciousPandaSquadGoals-TE6SELfItoL1LVFH",
+      "pregleda_twitch": 1638,
+      "termin": "2026-12-05 22:10",
+      "zakazano": "2026-12-05T22:10:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1796474088/twitch-clips/jynxzi-NurturingDeliciousPandaSquadGoals-TE6SELfItoL1LVFH.mp4",
+      "buffer": {
+        "6b1404eaf3705dcc30de1a80": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
     }
   ],
   "upozorenje": "2026-12-05"
