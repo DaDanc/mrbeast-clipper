@@ -662,6 +662,57 @@
       "link": "https://tiktok.com/@beastgodclipgod/video/7715930309430119719",
       "obavijest": true,
       "pregledi_obavijesti": []
+    },
+    {
+      "id": "FancyDeafGrassFeelsBadMan-q5T4GL2G5W-61iY6",
+      "streamer": "jynxzi",
+      "naslov": "Jynxzi's vape got cought",
+      "hook": "Jynxzi's vape got cought",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/FancyDeafGrassFeelsBadMan-q5T4GL2G5W-61iY6",
+      "pregleda_twitch": 4362,
+      "termin": "2026-12-06 13:05",
+      "zakazano": "2026-12-06T13:47:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1796560349/twitch-clips/jynxzi-FancyDeafGrassFeelsBadMan-q5T4GL2G5W-61iY6.mp4",
+      "buffer": {
+        "6b1555df6f7991d6c545cec9": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "GlamorousRefinedPuppyKlappa-4kl9IlPwT6cSPtRx",
+      "streamer": "jynxzi",
+      "naslov": "one in a krillion",
+      "hook": "one in a krillion",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/GlamorousRefinedPuppyKlappa-4kl9IlPwT6cSPtRx",
+      "pregleda_twitch": 1815,
+      "termin": "2026-12-06 20:50",
+      "zakazano": "2026-12-06T20:50:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1796560372/twitch-clips/jynxzi-GlamorousRefinedPuppyKlappa-4kl9IlPwT6cSPtRx.mp4",
+      "buffer": {
+        "6b1555f51c202fc1dc873182": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "PiliableOriginalMacaroniSSSsss-aVJ5VTRacx5SkEEa",
+      "streamer": "jynxzi",
+      "naslov": "Jynxzi Takes a Shave Break Midstream",
+      "hook": "Jynxzi Takes a Shave Break Midstream",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/PiliableOriginalMacaroniSSSsss-aVJ5VTRacx5SkEEa",
+      "pregleda_twitch": 1679,
+      "termin": "2026-12-06 23:01",
+      "zakazano": "2026-12-06T23:01:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1796560391/twitch-clips/jynxzi-PiliableOriginalMacaroniSSSsss-aVJ5VTRacx5SkEEa.mp4",
+      "buffer": {
+        "6b1556081835e1e9e94b845e": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
     }
   ],
   "upozorenje": "2026-12-05"
