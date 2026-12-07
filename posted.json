@@ -713,6 +713,57 @@
       "link": "https://tiktok.com/@beastgodclipgod/video/7716315057046539553",
       "obavijest": true,
       "pregledi_obavijesti": []
+    },
+    {
+      "id": "SpicyBrainyRedpandaCharlieBitMe-hCvBKHP7Zgk2rHIV",
+      "streamer": "jynxzi",
+      "naslov": "Hoodie aura",
+      "hook": "Hoodie aura",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/SpicyBrainyRedpandaCharlieBitMe-hCvBKHP7Zgk2rHIV",
+      "pregleda_twitch": 4121,
+      "termin": "2026-12-07 14:07",
+      "zakazano": "2026-12-07T15:23:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1796652490/twitch-clips/jynxzi-SpicyBrainyRedpandaCharlieBitMe-hCvBKHP7Zgk2rHIV.mp4",
+      "buffer": {
+        "6b16bdccd0861ec564025827": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "FragileJazzyApeTheTarFu-LooMK45idLIC-1CD",
+      "streamer": "jynxzi",
+      "naslov": "PARDON???",
+      "hook": "PARDON?",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/FragileJazzyApeTheTarFu-LooMK45idLIC-1CD",
+      "pregleda_twitch": 3423,
+      "termin": "2026-12-07 20:38",
+      "zakazano": "2026-12-07T20:38:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1796652514/twitch-clips/jynxzi-FragileJazzyApeTheTarFu-LooMK45idLIC-1CD.mp4",
+      "buffer": {
+        "6b16bde4d18794c597c02196": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "SullenDepressedWolfNononoCat-NxM9tkZNVX2X5Yv1",
+      "streamer": "jynxzi",
+      "naslov": "bro wants to do what?💀",
+      "hook": "bro wants to do what?",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/SullenDepressedWolfNononoCat-NxM9tkZNVX2X5Yv1",
+      "pregleda_twitch": 1879,
+      "termin": "2026-12-07 23:10",
+      "zakazano": "2026-12-07T23:10:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1796652567/twitch-clips/jynxzi-SullenDepressedWolfNononoCat-NxM9tkZNVX2X5Yv1.mp4",
+      "buffer": {
+        "6b16be1a3eda5ce76114a918": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
     }
   ],
   "upozorenje": "2026-12-05"
