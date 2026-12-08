@@ -778,8 +778,8 @@
       "buffer": {
         "6b1754ae966eb50a7a263316": "tiktok"
       },
-      "link": null,
-      "obavijest": false,
+      "link": "https://tiktok.com/@beastgodclipgod/video/7716912111376502049",
+      "obavijest": true,
       "pregledi_obavijesti": []
     },
     {
@@ -795,8 +795,8 @@
       "buffer": {
         "6b1754c147d203cbe2cc0b1e": "tiktok"
       },
-      "link": null,
-      "obavijest": false,
+      "link": "https://tiktok.com/@beastgodclipgod/video/7716966228161465639",
+      "obavijest": true,
       "pregledi_obavijesti": []
     },
     {
@@ -813,9 +813,9 @@
         "6b1754de471145638be2054c": "tiktok"
       },
       "link": null,
-      "obavijest": false,
+      "obavijest": true,
       "pregledi_obavijesti": []
     }
   ],
-  "upozorenje": "2026-12-05"
+  "upozorenje": "2026-12-09"
 }
