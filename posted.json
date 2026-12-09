@@ -815,6 +815,57 @@
       "link": null,
       "obavijest": true,
       "pregledi_obavijesti": []
+    },
+    {
+      "id": "BusyEvilLlamaBudBlast-2Iufekcus4wmFbEu",
+      "streamer": "jynxzi",
+      "naslov": "editors blur that",
+      "hook": "editors blur that",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/BusyEvilLlamaBudBlast-2Iufekcus4wmFbEu",
+      "pregleda_twitch": 4306,
+      "termin": "2026-12-09 14:50",
+      "zakazano": "2026-12-09T18:32:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1796836653/twitch-clips/jynxzi-BusyEvilLlamaBudBlast-2Iufekcus4wmFbEu.mp4",
+      "buffer": {
+        "6b198d2f9538c72ed5a49f2f": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "NastyGentleCakeDxAbomb-Y4gDKvqpj9v0-wOW",
+      "streamer": "jynxzi",
+      "naslov": "Jynxzi clutc....... geeg",
+      "hook": "Jynxzi clutc. geeg",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/NastyGentleCakeDxAbomb-Y4gDKvqpj9v0-wOW",
+      "pregleda_twitch": 1531,
+      "termin": "2026-12-09 16:55",
+      "zakazano": "2026-12-09T20:32:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1796836728/twitch-clips/jynxzi-NastyGentleCakeDxAbomb-Y4gDKvqpj9v0-wOW.mp4",
+      "buffer": {
+        "6b198d7a75942749f7c8f098": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "AttractiveLongPeanutCorgiDerp-vFWAxZecCVfc6j8s",
+      "streamer": "jynxzi",
+      "naslov": "its hivise birthday",
+      "hook": "its hivise birthday",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/AttractiveLongPeanutCorgiDerp-vFWAxZecCVfc6j8s",
+      "pregleda_twitch": 1407,
+      "termin": "2026-12-09 20:47",
+      "zakazano": "2026-12-09T22:32:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1796836761/twitch-clips/jynxzi-AttractiveLongPeanutCorgiDerp-vFWAxZecCVfc6j8s.mp4",
+      "buffer": {
+        "6b198d9bd1f4f9e8a7fcc35a": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
     }
   ],
   "upozorenje": "2026-12-09"
