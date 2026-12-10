@@ -917,6 +917,57 @@
       "link": "https://tiktok.com/@beastgodclipgod/video/7717719461498752289",
       "obavijest": true,
       "pregledi_obavijesti": []
+    },
+    {
+      "id": "TastyEnergeticOctopusPJSugar-_-6cnV8ANd5u1mSe",
+      "streamer": "jynxzi",
+      "naslov": "[700/730] 🟡 STREAM 700 IN A ROW 🟡 REACTS + CHESS + R6 DIAMOND PUSH 🟡",
+      "hook": "STREAM 700 IN A ROW REACTS",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/TastyEnergeticOctopusPJSugar-_-6cnV8ANd5u1mSe",
+      "pregleda_twitch": 1787,
+      "termin": "2026-12-11 16:39",
+      "zakazano": "2026-12-11T16:39:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1796945666/twitch-clips/jynxzi-TastyEnergeticOctopusPJSugar-_-6cnV8ANd5u1mSe.mp4",
+      "buffer": {
+        "6b1b3704ffb008d72589ba05": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "RefinedEnjoyableWaspOpieOP-mE12CRu8R2C6bqtm",
+      "streamer": "jynxzi",
+      "naslov": "nevr meet your heros",
+      "hook": "nevr meet your heros",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/RefinedEnjoyableWaspOpieOP-mE12CRu8R2C6bqtm",
+      "pregleda_twitch": 1587,
+      "termin": "2026-12-11 19:52",
+      "zakazano": "2026-12-11T19:52:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1796945714/twitch-clips/jynxzi-RefinedEnjoyableWaspOpieOP-mE12CRu8R2C6bqtm.mp4",
+      "buffer": {
+        "6b1b3733fb84a69829f1b772": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "JollySourRavenPJSalt-n0WB98cqQOq7Ja7Z",
+      "streamer": "caseoh_",
+      "naslov": "my bad",
+      "hook": "my bad",
+      "twitch": "https://www.twitch.tv/caseoh_/clip/JollySourRavenPJSalt-n0WB98cqQOq7Ja7Z",
+      "pregleda_twitch": 17334,
+      "termin": "2026-12-11 22:03",
+      "zakazano": "2026-12-11T22:03:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1796945760/twitch-clips/caseoh_-JollySourRavenPJSalt-n0WB98cqQOq7Ja7Z.mp4",
+      "buffer": {
+        "6b1b3762fb84a69829f1b9d2": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
     }
   ],
   "upozorenje": "2026-12-09"
