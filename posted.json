@@ -866,6 +866,57 @@
       "link": null,
       "obavijest": false,
       "pregledi_obavijesti": []
+    },
+    {
+      "id": "GoodSullenHorseradishBigBrother-1J2KQ2_uQXlOCCFS",
+      "streamer": "jynxzi",
+      "naslov": "pfft",
+      "hook": "pfft",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/GoodSullenHorseradishBigBrother-1J2KQ2_uQXlOCCFS",
+      "pregleda_twitch": 2059,
+      "termin": "2026-12-10 12:40",
+      "zakazano": "2026-12-10T12:40:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1796861597/twitch-clips/jynxzi-GoodSullenHorseradishBigBrother-1J2KQ2_uQXlOCCFS.mp4",
+      "buffer": {
+        "6b19ee9fe0c82bff34fcd0dd": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "DiligentAverageNigiriOptimizePrime-hTy2ztQAL0jMMGFa",
+      "streamer": "jynxzi",
+      "naslov": "wtf are they talking abou",
+      "hook": "wtf are they talking abou",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/DiligentAverageNigiriOptimizePrime-hTy2ztQAL0jMMGFa",
+      "pregleda_twitch": 1260,
+      "termin": "2026-12-10 15:47",
+      "zakazano": "2026-12-10T15:47:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1796861705/twitch-clips/jynxzi-DiligentAverageNigiriOptimizePrime-hTy2ztQAL0jMMGFa.mp4",
+      "buffer": {
+        "6b19ef0ce63d8e6a1bce2cbd": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "SmilingAmorphousHornetBabyRage-2ilSf_MO7aN0qSi3",
+      "streamer": "jynxzi",
+      "naslov": "junko is fried",
+      "hook": "junko is fried",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/SmilingAmorphousHornetBabyRage-2ilSf_MO7aN0qSi3",
+      "pregleda_twitch": 1237,
+      "termin": "2026-12-10 17:53",
+      "zakazano": "2026-12-10T17:53:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1796861776/twitch-clips/jynxzi-SmilingAmorphousHornetBabyRage-2ilSf_MO7aN0qSi3.mp4",
+      "buffer": {
+        "6b19ef53c48a84973966de2c": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
     }
   ],
   "upozorenje": "2026-12-09"
