@@ -1019,6 +1019,57 @@
       "link": "https://tiktok.com/@beastgodclipgod/video/7718545384523549985",
       "obavijest": true,
       "pregledi_obavijesti": []
+    },
+    {
+      "id": "SuaveBlazingPandaShazBotstix-fdv-kj_RW9nJLux7",
+      "streamer": "jynxzi",
+      "naslov": "ahh almost almost",
+      "hook": "ahh almost almost",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/SuaveBlazingPandaShazBotstix-fdv-kj_RW9nJLux7",
+      "pregleda_twitch": 3221,
+      "termin": "2026-12-13 14:08",
+      "zakazano": "2026-12-13T14:08:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1797124736/twitch-clips/jynxzi-SuaveBlazingPandaShazBotstix-fdv-kj_RW9nJLux7.mp4",
+      "buffer": {
+        "6b1df2814e5641fbcc93c219": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "WrongBlushingMonkeyPoooound-r-SfXOuRWsywuFel",
+      "streamer": "jynxzi",
+      "naslov": "gooning mid match",
+      "hook": "gooning mid match",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/WrongBlushingMonkeyPoooound-r-SfXOuRWsywuFel",
+      "pregleda_twitch": 1324,
+      "termin": "2026-12-13 17:34",
+      "zakazano": "2026-12-13T17:34:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1797124761/twitch-clips/jynxzi-WrongBlushingMonkeyPoooound-r-SfXOuRWsywuFel.mp4",
+      "buffer": {
+        "6b1df29b57640054284c297c": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "BlightedObeseWheelBlargNaut-jqcMavXkPz9NH7O1",
+      "streamer": "jynxzi",
+      "naslov": "shouted me out",
+      "hook": "shouted me out",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/BlightedObeseWheelBlargNaut-jqcMavXkPz9NH7O1",
+      "pregleda_twitch": 1098,
+      "termin": "2026-12-13 19:48",
+      "zakazano": "2026-12-13T19:48:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1797124788/twitch-clips/jynxzi-BlightedObeseWheelBlargNaut-jqcMavXkPz9NH7O1.mp4",
+      "buffer": {
+        "6b1df2b64e5641fbcc93c6ae": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
     }
   ],
   "upozorenje": "2026-12-09"
