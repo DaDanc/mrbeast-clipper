@@ -1172,6 +1172,57 @@
       "link": null,
       "obavijest": false,
       "pregledi_obavijesti": []
+    },
+    {
+      "id": "CharmingManlyGoshawkSwiftRage-DOzN-98ETLKhXkNE",
+      "streamer": "jynxzi",
+      "naslov": "hivise",
+      "hook": "hivise",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/CharmingManlyGoshawkSwiftRage-DOzN-98ETLKhXkNE",
+      "pregleda_twitch": 1288,
+      "termin": "2026-12-16 17:02",
+      "zakazano": "2026-12-16T17:02:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1797378287/twitch-clips/jynxzi-CharmingManlyGoshawkSwiftRage-DOzN-98ETLKhXkNE.mp4",
+      "buffer": {
+        "6b21d0f071a67a0ed8d758aa": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "OptimisticAthleticFalconYee-wDzCkFyhBKpQ1u5t",
+      "streamer": "jynxzi",
+      "naslov": "crashout 😭🥀",
+      "hook": "crashout",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/OptimisticAthleticFalconYee-wDzCkFyhBKpQ1u5t",
+      "pregleda_twitch": 1125,
+      "termin": "2026-12-16 19:23",
+      "zakazano": "2026-12-16T19:23:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1797378331/twitch-clips/jynxzi-OptimisticAthleticFalconYee-wDzCkFyhBKpQ1u5t.mp4",
+      "buffer": {
+        "6b21d11dcb7ccd9377a0055e": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "RenownedGloriousJackalFunRun-anPkk1xoPNnu0TLI",
+      "streamer": "jynxzi",
+      "naslov": "he said he would help.",
+      "hook": "he said he would help",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/RenownedGloriousJackalFunRun-anPkk1xoPNnu0TLI",
+      "pregleda_twitch": 1079,
+      "termin": "2026-12-16 22:55",
+      "zakazano": "2026-12-16T22:55:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1797378357/twitch-clips/jynxzi-RenownedGloriousJackalFunRun-anPkk1xoPNnu0TLI.mp4",
+      "buffer": {
+        "6b21d13771a67a0ed8d769fb": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
     }
   ],
   "upozorenje": "2026-12-09"
