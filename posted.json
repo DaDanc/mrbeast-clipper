@@ -1223,6 +1223,57 @@
       "link": "https://tiktok.com/@beastgodclipgod/video/7720023774418046241",
       "obavijest": true,
       "pregledi_obavijesti": []
+    },
+    {
+      "id": "SmoothAggressiveWebKeepo-vohWsvpoT_dBAIqm",
+      "streamer": "jynxzi",
+      "naslov": "chess rage clip",
+      "hook": "chess rage clip",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/SmoothAggressiveWebKeepo-vohWsvpoT_dBAIqm",
+      "pregleda_twitch": 2728,
+      "termin": "2026-12-17 14:25",
+      "zakazano": "2026-12-17T14:25:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1797503310/twitch-clips/jynxzi-SmoothAggressiveWebKeepo-vohWsvpoT_dBAIqm.mp4",
+      "buffer": {
+        "6b23b95085b585f30fe83bca": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "SparklingOutstandingBaguetteNononoCat-9h1UzvJCjpXQD647",
+      "streamer": "jynxzi",
+      "naslov": "Junko Plays Krillion",
+      "hook": "Junko Plays Krillion",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/SparklingOutstandingBaguetteNononoCat-9h1UzvJCjpXQD647",
+      "pregleda_twitch": 1340,
+      "termin": "2026-12-17 17:13",
+      "zakazano": "2026-12-17T17:13:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1797503363/twitch-clips/jynxzi-SparklingOutstandingBaguetteNononoCat-9h1UzvJCjpXQD647.mp4",
+      "buffer": {
+        "6b23b985950f1e163095cc01": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "SarcasticInterestingDogFutureMan-LfZFtKVTA3h84hkF",
+      "streamer": "jynxzi",
+      "naslov": "LMFAOAOAOAO",
+      "hook": "LMFAOAOAOAO",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/SarcasticInterestingDogFutureMan-LfZFtKVTA3h84hkF",
+      "pregleda_twitch": 1289,
+      "termin": "2026-12-17 21:16",
+      "zakazano": "2026-12-17T21:16:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1797503377/twitch-clips/jynxzi-SarcasticInterestingDogFutureMan-LfZFtKVTA3h84hkF.mp4",
+      "buffer": {
+        "6b23b9934cc6ddc72e15405e": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
     }
   ],
   "upozorenje": "2026-12-17"
