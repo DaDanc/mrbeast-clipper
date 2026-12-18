@@ -1274,6 +1274,57 @@
       "link": "https://tiktok.com/@beastgodclipgod/video/7720369374896377121",
       "obavijest": true,
       "pregledi_obavijesti": []
+    },
+    {
+      "id": "DarlingEntertainingTaroArsonNoSexy-MXOAFITZ6Mc8ahbK",
+      "streamer": "jynxzi",
+      "naslov": "CANCELLED",
+      "hook": "CANCELLED",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/DarlingEntertainingTaroArsonNoSexy-MXOAFITZ6Mc8ahbK",
+      "pregleda_twitch": 2250,
+      "termin": "2026-12-18 14:45",
+      "zakazano": "2026-12-18T14:45:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1797587996/twitch-clips/jynxzi-DarlingEntertainingTaroArsonNoSexy-MXOAFITZ6Mc8ahbK.mp4",
+      "buffer": {
+        "6b25041eca3630c14d7499f7": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "ShakingOriginalWhaleTheRinger-l9yUnw4bVjs6DPgl",
+      "streamer": "jynxzi",
+      "naslov": "jynxi",
+      "hook": "jynxi",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/ShakingOriginalWhaleTheRinger-l9yUnw4bVjs6DPgl",
+      "pregleda_twitch": 1803,
+      "termin": "2026-12-18 18:00",
+      "zakazano": "2026-12-18T18:00:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1797588017/twitch-clips/jynxzi-ShakingOriginalWhaleTheRinger-l9yUnw4bVjs6DPgl.mp4",
+      "buffer": {
+        "6b25043556e670e556cac4c3": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "FlirtyCrunchyFrogRiPepperonis-PaT8hDAqvPLaxaRe",
+      "streamer": "jynxzi",
+      "naslov": "yo wtf is jynxi in",
+      "hook": "yo wtf is jynxi in",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/FlirtyCrunchyFrogRiPepperonis-PaT8hDAqvPLaxaRe",
+      "pregleda_twitch": 1493,
+      "termin": "2026-12-18 21:09",
+      "zakazano": "2026-12-18T21:09:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1797588051/twitch-clips/jynxzi-FlirtyCrunchyFrogRiPepperonis-PaT8hDAqvPLaxaRe.mp4",
+      "buffer": {
+        "6b2504552bc32512fae6d934": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
     }
   ],
   "upozorenje": "2026-12-17"
