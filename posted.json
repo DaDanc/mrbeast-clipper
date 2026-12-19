@@ -1325,6 +1325,57 @@
       "link": "https://tiktok.com/@beastgodclipgod/video/7720738654187998503",
       "obavijest": true,
       "pregledi_obavijesti": []
+    },
+    {
+      "id": "TameSteamyInternBuddhaBar-n1DxoFAPQW3loPcx",
+      "streamer": "jynxzi",
+      "naslov": "lil beck",
+      "hook": "lil beck",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/TameSteamyInternBuddhaBar-n1DxoFAPQW3loPcx",
+      "pregleda_twitch": 2331,
+      "termin": "2026-12-19 13:03",
+      "zakazano": "2026-12-19T13:03:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1797673035/twitch-clips/jynxzi-TameSteamyInternBuddhaBar-n1DxoFAPQW3loPcx.mp4",
+      "buffer": {
+        "6b26504ca35e6e409db4cbce": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "ElegantDistinctRavenSquadGoals-UtEtWi4VfR35qOmq",
+      "streamer": "jynxzi",
+      "naslov": "holy rare one",
+      "hook": "holy rare one",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/ElegantDistinctRavenSquadGoals-UtEtWi4VfR35qOmq",
+      "pregleda_twitch": 2003,
+      "termin": "2026-12-19 16:40",
+      "zakazano": "2026-12-19T16:40:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1797673051/twitch-clips/jynxzi-ElegantDistinctRavenSquadGoals-UtEtWi4VfR35qOmq.mp4",
+      "buffer": {
+        "6b26505cb69b913abbb7a1e4": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "BlightedEnjoyableSwordSquadGoals-qLy_NhpEjpeiBNeJ",
+      "streamer": "jynxzi",
+      "naslov": "ALIEN GAMBIT",
+      "hook": "ALIEN GAMBIT",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/BlightedEnjoyableSwordSquadGoals-qLy_NhpEjpeiBNeJ",
+      "pregleda_twitch": 1371,
+      "termin": "2026-12-19 20:25",
+      "zakazano": "2026-12-19T20:25:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1797673071/twitch-clips/jynxzi-BlightedEnjoyableSwordSquadGoals-qLy_NhpEjpeiBNeJ.mp4",
+      "buffer": {
+        "6b26507026775268ff401f0a": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
     }
   ],
   "upozorenje": "2026-12-17"
