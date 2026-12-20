@@ -1376,6 +1376,57 @@
       "link": "https://tiktok.com/@beastgodclipgod/video/7721098410589195559",
       "obavijest": true,
       "pregledi_obavijesti": []
+    },
+    {
+      "id": "BillowingUninterestedHorseradishFloof-5RtIzhtt2tkSVSmW",
+      "streamer": "jynxzi",
+      "naslov": "dumbass 3",
+      "hook": "dumbass 3",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/BillowingUninterestedHorseradishFloof-5RtIzhtt2tkSVSmW",
+      "pregleda_twitch": 2206,
+      "termin": "2026-12-20 16:00",
+      "zakazano": "2026-12-20T16:00:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1797759771/twitch-clips/jynxzi-BillowingUninterestedHorseradishFloof-5RtIzhtt2tkSVSmW.mp4",
+      "buffer": {
+        "6b27a31dc7a6e541bd25e046": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "CarelessCrackyDelicataKippa-imgAUtAIFRUHRZ_s",
+      "streamer": "jynxzi",
+      "naslov": "Philippians 4:8",
+      "hook": "Philippians 4:8",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/CarelessCrackyDelicataKippa-imgAUtAIFRUHRZ_s",
+      "pregleda_twitch": 2133,
+      "termin": "2026-12-20 18:43",
+      "zakazano": "2026-12-20T18:43:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1797759800/twitch-clips/jynxzi-CarelessCrackyDelicataKippa-imgAUtAIFRUHRZ_s.mp4",
+      "buffer": {
+        "6b27a33a544619e160f9eaa3": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "DrabRudeCobblerMingLee-UTTsX1evevh2gMGr",
+      "streamer": "jynxzi",
+      "naslov": "jynxi tells lesion hes to his left then he dies to the person on the left",
+      "hook": "jynxi tells lesion hes to his",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/DrabRudeCobblerMingLee-UTTsX1evevh2gMGr",
+      "pregleda_twitch": 1569,
+      "termin": "2026-12-20 22:12",
+      "zakazano": "2026-12-20T22:12:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1797759827/twitch-clips/jynxzi-DrabRudeCobblerMingLee-UTTsX1evevh2gMGr.mp4",
+      "buffer": {
+        "6b27a355544619e160f9fdc6": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
     }
   ],
   "upozorenje": "2026-12-20"
