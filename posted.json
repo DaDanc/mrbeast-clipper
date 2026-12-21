@@ -1427,6 +1427,57 @@
       "link": "https://tiktok.com/@beastgodclipgod/video/7721497073530457383",
       "obavijest": true,
       "pregledi_obavijesti": []
+    },
+    {
+      "id": "PeacefulGrossCheesecakeYee-J5l321SD8xbOTo1R",
+      "streamer": "jynxzi",
+      "naslov": "window massacre",
+      "hook": "window massacre",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/PeacefulGrossCheesecakeYee-J5l321SD8xbOTo1R",
+      "pregleda_twitch": 1622,
+      "termin": "2026-12-21 12:31",
+      "zakazano": "2026-12-21T12:31:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1797851279/twitch-clips/jynxzi-PeacefulGrossCheesecakeYee-J5l321SD8xbOTo1R.mp4",
+      "buffer": {
+        "6b290891757db72e6df312da": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "PowerfulInspiringKiwiBrokeBack-90XANQNcmM3K7ZJI",
+      "streamer": "jynxzi",
+      "naslov": "madarjende",
+      "hook": "madarjende",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/PowerfulInspiringKiwiBrokeBack-90XANQNcmM3K7ZJI",
+      "pregleda_twitch": 1532,
+      "termin": "2026-12-21 16:12",
+      "zakazano": "2026-12-21T16:12:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1797851303/twitch-clips/jynxzi-PowerfulInspiringKiwiBrokeBack-90XANQNcmM3K7ZJI.mp4",
+      "buffer": {
+        "6b2908a863080adef6db6ae9": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "BlushingArtsyMarjoramWow-Ycgw-h1tfCFMw6n7",
+      "streamer": "jynxzi",
+      "naslov": "n word",
+      "hook": "n word",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/BlushingArtsyMarjoramWow-Ycgw-h1tfCFMw6n7",
+      "pregleda_twitch": 1440,
+      "termin": "2026-12-21 19:10",
+      "zakazano": "2026-12-21T19:10:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1797851333/twitch-clips/jynxzi-BlushingArtsyMarjoramWow-Ycgw-h1tfCFMw6n7.mp4",
+      "buffer": {
+        "6b2908c763080adef6db6e43": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
     }
   ],
   "upozorenje": "2026-12-21"
