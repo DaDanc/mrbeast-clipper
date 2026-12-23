@@ -1529,6 +1529,57 @@
       "link": null,
       "obavijest": true,
       "pregledi_obavijesti": []
+    },
+    {
+      "id": "SmoothCuriousBunnyKappaPride-ycffqA7HKXD0jyiN",
+      "streamer": "jynxzi",
+      "naslov": "Stream streak he lost btw",
+      "hook": "Stream streak he lost btw",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/SmoothCuriousBunnyKappaPride-ycffqA7HKXD0jyiN",
+      "pregleda_twitch": 2022,
+      "termin": "2026-12-23 12:16",
+      "zakazano": "2026-12-23T12:16:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1798022910/twitch-clips/jynxzi-SmoothCuriousBunnyKappaPride-ycffqA7HKXD0jyiN.mp4",
+      "buffer": {
+        "6b2ba700b205fc5c2e39ae97": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "AmazingHotChimpanzeeNomNom-5-ozcOGqkuQW-Y8g",
+      "streamer": "jynxzi",
+      "naslov": "bobby fischer",
+      "hook": "bobby fischer",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/AmazingHotChimpanzeeNomNom-5-ozcOGqkuQW-Y8g",
+      "pregleda_twitch": 1804,
+      "termin": "2026-12-23 19:09",
+      "zakazano": "2026-12-23T19:09:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1798022923/twitch-clips/jynxzi-AmazingHotChimpanzeeNomNom-5-ozcOGqkuQW-Y8g.mp4",
+      "buffer": {
+        "6b2ba70cbb9e79a598e98898": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "InventiveObliviousMelonHeyGirl-gjG1B_A75_2Jktpo",
+      "streamer": "jynxzi",
+      "naslov": "ohne??",
+      "hook": "ohne?",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/InventiveObliviousMelonHeyGirl-gjG1B_A75_2Jktpo",
+      "pregleda_twitch": 1646,
+      "termin": "2026-12-23 21:49",
+      "zakazano": "2026-12-23T21:49:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1798022933/twitch-clips/jynxzi-InventiveObliviousMelonHeyGirl-gjG1B_A75_2Jktpo.mp4",
+      "buffer": {
+        "6b2ba717bb9e79a598e98d0d": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
     }
   ],
   "upozorenje": "2026-12-21"
