@@ -1527,7 +1527,7 @@
         "6b2a54600ae31c9840a07e9f": "tiktok"
       },
       "link": null,
-      "obavijest": false,
+      "obavijest": true,
       "pregledi_obavijesti": []
     }
   ],
