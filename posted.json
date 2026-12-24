@@ -1595,7 +1595,7 @@
         "6b2cf98ccf4001168b6fe9a1": "tiktok"
       },
       "link": null,
-      "obavijest": false,
+      "obavijest": true,
       "pregledi_obavijesti": []
     },
     {
@@ -1612,7 +1612,7 @@
         "6b2cf9a0cf4001168b6fec1f": "tiktok"
       },
       "link": null,
-      "obavijest": false,
+      "obavijest": true,
       "pregledi_obavijesti": []
     },
     {
