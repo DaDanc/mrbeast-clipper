@@ -1631,6 +1631,57 @@
       "link": null,
       "obavijest": true,
       "pregledi_obavijesti": []
+    },
+    {
+      "id": "BelovedPiercingCarrotMcaT-_nmRaDj4_RUrBvAD",
+      "streamer": "jynxzi",
+      "naslov": "scream",
+      "hook": "scream",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/BelovedPiercingCarrotMcaT-_nmRaDj4_RUrBvAD",
+      "pregleda_twitch": 1682,
+      "termin": "2026-12-25 14:57",
+      "zakazano": "2026-12-25T14:57:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1798196459/twitch-clips/jynxzi-BelovedPiercingCarrotMcaT-_nmRaDj4_RUrBvAD.mp4",
+      "buffer": {
+        "6b2e4cf21444d0e1aa416ad2": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "PeppyRealChimpanzeeTinyFace-A969Oz8id-SwYt91",
+      "streamer": "jynxzi",
+      "naslov": "jynxzi cooks",
+      "hook": "jynxzi cooks",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/PeppyRealChimpanzeeTinyFace-A969Oz8id-SwYt91",
+      "pregleda_twitch": 1396,
+      "termin": "2026-12-25 20:02",
+      "zakazano": "2026-12-25T20:02:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1798196491/twitch-clips/jynxzi-PeppyRealChimpanzeeTinyFace-A969Oz8id-SwYt91.mp4",
+      "buffer": {
+        "6b2e4d0d6a8dfd2bf7bca4c4": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "InquisitivePleasantBeanImGlitch-wlJNZWnQN-e4YZLp",
+      "streamer": "jynxzi",
+      "naslov": "there is a blunder",
+      "hook": "there is a blunder",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/InquisitivePleasantBeanImGlitch-wlJNZWnQN-e4YZLp",
+      "pregleda_twitch": 1158,
+      "termin": "2026-12-25 22:02",
+      "zakazano": "2026-12-25T22:02:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1798196516/twitch-clips/jynxzi-InquisitivePleasantBeanImGlitch-wlJNZWnQN-e4YZLp.mp4",
+      "buffer": {
+        "6b2e4d269150bd720a355c4b": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
     }
   ],
   "upozorenje": "2026-12-21"
