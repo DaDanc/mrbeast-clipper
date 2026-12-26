@@ -1682,6 +1682,57 @@
       "link": null,
       "obavijest": true,
       "pregledi_obavijesti": []
+    },
+    {
+      "id": "ScaryWittyNeanderthalPRChase-HCC9a4A1VpCAhybm",
+      "streamer": "jynxzi",
+      "naslov": "present",
+      "hook": "present",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/ScaryWittyNeanderthalPRChase-HCC9a4A1VpCAhybm",
+      "pregleda_twitch": 2510,
+      "termin": "2026-12-26 12:15",
+      "zakazano": "2026-12-26T12:15:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1798281240/twitch-clips/jynxzi-ScaryWittyNeanderthalPRChase-HCC9a4A1VpCAhybm.mp4",
+      "buffer": {
+        "6b2f981a73b72b98a41110b5": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "ArborealObeseCiderThunBeast-EbpzJeounMVd_8Qi",
+      "streamer": "jynxzi",
+      "naslov": "nettt",
+      "hook": "nett",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/ArborealObeseCiderThunBeast-EbpzJeounMVd_8Qi",
+      "pregleda_twitch": 1425,
+      "termin": "2026-12-26 16:35",
+      "zakazano": "2026-12-26T16:35:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1798281304/twitch-clips/jynxzi-ArborealObeseCiderThunBeast-EbpzJeounMVd_8Qi.mp4",
+      "buffer": {
+        "6b2f985a6a8dfd2bf72be491": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "TangibleRefinedClipsdadNerfBlueBlaster-AFty_tandahkObqg",
+      "streamer": "jynxzi",
+      "naslov": "jynxzi walked into checkmate and lost it",
+      "hook": "jynxzi walked into checkmate and lost",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/TangibleRefinedClipsdadNerfBlueBlaster-AFty_tandahkObqg",
+      "pregleda_twitch": 1320,
+      "termin": "2026-12-26 23:08",
+      "zakazano": "2026-12-26T23:08:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1798281339/twitch-clips/jynxzi-TangibleRefinedClipsdadNerfBlueBlaster-AFty_tandahkObqg.mp4",
+      "buffer": {
+        "6b2f987db240e18b87e49204": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
     }
   ],
   "upozorenje": "2026-12-21"
