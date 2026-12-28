@@ -1784,6 +1784,57 @@
       "link": null,
       "obavijest": true,
       "pregledi_obavijesti": []
+    },
+    {
+      "id": "AggressiveAffluentMarrowTebowing-YiX1uTm5_87FvyWe",
+      "streamer": "jynxzi",
+      "naslov": "oops",
+      "hook": "oops",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/AggressiveAffluentMarrowTebowing-YiX1uTm5_87FvyWe",
+      "pregleda_twitch": 2770,
+      "termin": "2026-12-28 15:57",
+      "zakazano": "2026-12-28T15:57:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1798460387/twitch-clips/jynxzi-AggressiveAffluentMarrowTebowing-YiX1uTm5_87FvyWe.mp4",
+      "buffer": {
+        "6b3253e4f6a868c2c9321edb": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "ThirstyAmazonianTrayImGlitch-MvqW3mi55oDiTigF",
+      "streamer": "jynxzi",
+      "naslov": "hivise trolling jynxzi webcam on christmas",
+      "hook": "hivise trolling jynxzi webcam on christmas",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/ThirstyAmazonianTrayImGlitch-MvqW3mi55oDiTigF",
+      "pregleda_twitch": 1970,
+      "termin": "2026-12-28 18:41",
+      "zakazano": "2026-12-28T18:41:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1798460405/twitch-clips/jynxzi-ThirstyAmazonianTrayImGlitch-MvqW3mi55oDiTigF.mp4",
+      "buffer": {
+        "6b3253f708f19e7bb3f741ee": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "AnimatedSneakyThymeUWot-5L9F27RoEuDHksYi",
+      "streamer": "jynxzi",
+      "naslov": "jynxzi esports in a nutshell",
+      "hook": "jynxzi esports in a nutshell",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/AnimatedSneakyThymeUWot-5L9F27RoEuDHksYi",
+      "pregleda_twitch": 1451,
+      "termin": "2026-12-28 23:08",
+      "zakazano": "2026-12-28T23:08:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1798460433/twitch-clips/jynxzi-AnimatedSneakyThymeUWot-5L9F27RoEuDHksYi.mp4",
+      "buffer": {
+        "6b32541220fdbc280005a395": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
     }
   ],
   "upozorenje": "2026-12-27"
