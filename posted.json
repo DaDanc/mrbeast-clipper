@@ -1835,6 +1835,57 @@
       "link": "https://tiktok.com/@beastgodclipgod/video/7724480192025988391",
       "obavijest": true,
       "pregledi_obavijesti": []
+    },
+    {
+      "id": "SoftCarefulPastaThunBeast-e4uvuxlqz0mcGprx",
+      "streamer": "jynxzi",
+      "naslov": "junko",
+      "hook": "junko",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/SoftCarefulPastaThunBeast-e4uvuxlqz0mcGprx",
+      "pregleda_twitch": 2368,
+      "termin": "2026-12-29 13:18",
+      "zakazano": "2026-12-29T13:18:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1798544006/twitch-clips/jynxzi-SoftCarefulPastaThunBeast-e4uvuxlqz0mcGprx.mp4",
+      "buffer": {
+        "6b339a893dd7e557e415f0bd": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "TangentialGorgeousSquirrelDoritosChip-KMkA58A2Yno-55jz",
+      "streamer": "jynxzi",
+      "naslov": "Geek waited hours to say one joke",
+      "hook": "Geek waited hours to say one",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/TangentialGorgeousSquirrelDoritosChip-KMkA58A2Yno-55jz",
+      "pregleda_twitch": 1998,
+      "termin": "2026-12-29 17:07",
+      "zakazano": "2026-12-29T17:07:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1798544019/twitch-clips/jynxzi-TangentialGorgeousSquirrelDoritosChip-KMkA58A2Yno-55jz.mp4",
+      "buffer": {
+        "6b339a95bb8c93633811137f": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "AlluringDelightfulCormorantPJSugar-cRG8jEtBCQ3BlZIE",
+      "streamer": "jynxzi",
+      "naslov": "jynxzi thought it was something else",
+      "hook": "jynxzi thought it was something else",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/AlluringDelightfulCormorantPJSugar-cRG8jEtBCQ3BlZIE",
+      "pregleda_twitch": 1544,
+      "termin": "2026-12-29 22:27",
+      "zakazano": "2026-12-29T22:27:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1798544041/twitch-clips/jynxzi-AlluringDelightfulCormorantPJSugar-cRG8jEtBCQ3BlZIE.mp4",
+      "buffer": {
+        "6b339aab7e0aa6b99b234d39": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
     }
   ],
   "upozorenje": "2026-12-27"
