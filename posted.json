@@ -1937,6 +1937,57 @@
       "link": "https://tiktok.com/@beastgodclipgod/video/7725207450856574247",
       "obavijest": true,
       "pregledi_obavijesti": []
+    },
+    {
+      "id": "MuddyObservantConsoleBrokeBack-8DcbCy9g0N6MSORn",
+      "streamer": "jynxzi",
+      "naslov": "LOL jynxzi mad",
+      "hook": "jynxzi mad",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/MuddyObservantConsoleBrokeBack-8DcbCy9g0N6MSORn",
+      "pregleda_twitch": 3309,
+      "termin": "2026-12-31 12:25",
+      "zakazano": "2026-12-31T12:45:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1798716603/twitch-clips/jynxzi-MuddyObservantConsoleBrokeBack-8DcbCy9g0N6MSORn.mp4",
+      "buffer": {
+        "6b363cc2066df54c8207aaa4": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "AnnoyingTallTurtleNomNom-Eni3KsdqMloyH74m",
+      "streamer": "jynxzi",
+      "naslov": "BEST",
+      "hook": "BEST",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/AnnoyingTallTurtleNomNom-Eni3KsdqMloyH74m",
+      "pregleda_twitch": 2662,
+      "termin": "2026-12-31 17:22",
+      "zakazano": "2026-12-31T17:22:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1798716624/twitch-clips/jynxzi-AnnoyingTallTurtleNomNom-Eni3KsdqMloyH74m.mp4",
+      "buffer": {
+        "6b363cd2bb0f54f22dd3a00f": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
+    },
+    {
+      "id": "CorrectBlatantEggKeepo-P5DMdny0N5AL7jHG",
+      "streamer": "jynxzi",
+      "naslov": "Jyzxie chess clip",
+      "hook": "Jyzxie chess clip",
+      "twitch": "https://www.twitch.tv/jynxzi/clip/CorrectBlatantEggKeepo-P5DMdny0N5AL7jHG",
+      "pregleda_twitch": 2027,
+      "termin": "2026-12-31 21:09",
+      "zakazano": "2026-12-31T21:09:00+01:00",
+      "video": "https://res.cloudinary.com/lewwo8mz/video/upload/v1798716641/twitch-clips/jynxzi-CorrectBlatantEggKeepo-P5DMdny0N5AL7jHG.mp4",
+      "buffer": {
+        "6b363ce36fcef7f14c7f5e2f": "tiktok"
+      },
+      "link": null,
+      "obavijest": false,
+      "pregledi_obavijesti": []
     }
   ],
   "upozorenje": "2026-12-27"
